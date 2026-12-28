@@ -8,6 +8,30 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 - Added theme colors introduced in VSCode since 1.19.1 (up to 1.152), including chat, Agents window, merge editor, multi diff editor, source control graph, sticky scroll, and top/bottom activity bar colors
 - Added themes
+  - 0x96f Dark  
+  - 0x96f Light  
+  - Aftertaerm Dark  
+  - Aftertaerm Light  
+  - Arroz con Dulce Dark  
+  - Arroz con Dulce Light  
+  - Ascendancy Dark  
+  - Ascendancy Light  
+  - Aztec Dark  
+  - Aztec Light  
+  - Berlin Dark  
+  - Berlin Light  
+  - Bogota Dark  
+  - Bogota Light  
+  - boo-shnickle  
+  - boo-shnickle-light  
+  - Bosque Dark  
+  - Bosque Light  
+  - Brasa Dark  
+  - Brasa Light  
+  - Cacao Dark  
+  - Cacao Light  
+  - carbonfox Dark  
+  - carbonfox Light  
   - caroline Dark  
   - caroline Light  
   - Catppuccin Frappe Dark  
@@ -17,26 +41,199 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
   - Catppuccin Macchiato Light  
   - Catppuccin Mocha Dark  
   - Catppuccin Mocha Light  
+  - Cerulean Signal Dark  
+  - Cerulean Signal Light  
+  - Charcoal Dark  
+  - Charcoal Light  
+  - Chicago Day Dark  
+  - Chicago Day Light  
+  - Chicago Night Dark  
+  - Chicago Night Light  
+  - Chinoiserie Dark  
+  - Chinoiserie Light  
+  - Chinoiserie Midnight Dark  
+  - Chinoiserie Midnight Light  
+  - Chinoiserie Morandi Dark  
+  - Chinoiserie Morandi Light  
+  - Chinoiserie Night Dark  
+  - Chinoiserie Night Light  
+  - Corduroy  
+  - Corduroy Dark  
+  - Cyberpunk Dark  
+  - Cyberpunk Light  
+  - dawnfox  
+  - dayfox  
+  - Deep Oceanic Next Dark  
+  - Deep Oceanic Next Light  
+  - Digital Rain Dark  
+  - Digital Rain Light  
+  - duskfox Dark  
+  - duskfox Light  
+  - Eldritch Dark  
+  - Eldritch Light  
   - eris Dark  
   - eris Light  
   - Evenok Dark  
   - Evenok Light  
   - Everforest Dark Hard  
-  - Everforest Dark Hard Light  
+  - Everforest Dark Medium  
+  - Everforest Dark Soft  
+  - Everforest Light (Hard)  
+  - Everforest Light (Medium)  
+  - Everforest Light (Soft)  
+  - Flexoki Dark  
+  - Flexoki Light  
+  - Github Dark  
+  - Github Dark Colorblind  
+  - Github Dark Dimmed  
+  - Github Dark Dimmed Light  
+  - Github Dark High Contrast  
+  - Github Light  
+  - Github Light Colorblind  
+  - Github Light High Contrast  
+  - Gruvbox dark  
+  - Gruvbox Dark Medium (Forest)  
+  - Gruvbox Dark Medium (Forest) Light  
+  - Gruvbox Light  
+  - Hardhacker Dark  
+  - Hardhacker Light  
+  - Helsinki Dark  
+  - Helsinki Light  
+  - Jabuti Dark  
+  - Jabuti Light  
+  - Jellybeans Dark  
+  - Jellybeans Light  
+  - Kanagawa Dragon Dark  
+  - Kanagawa Dragon Light  
+  - Kissa Latte  
+  - Kissa Macchiato Dark  
+  - Kissa Macchiato Light  
+  - Lahabana Dark  
+  - Lahabana Light  
+  - Lavense Dark  
+  - Lavense Light  
+  - Lichen Chartreuse Dark  
+  - Lichen Chartreuse Light  
+  - Linux VT Dark  
+  - Linux VT Light  
+  - London  
+  - Madrid Dark  
+  - Madrid Light  
+  - Measured Dark  
+  - Measured Light  
+  - Mezcal Dark  
+  - Mezcal Light  
+  - Miami Dark  
+  - Miami Light  
+  - Moonlight Dark  
+  - Moonlight Light  
   - Mountain Dark  
   - Mountain Light  
+  - Neovim Dark  
+  - Neovim Light  
+  - nightfox Dark  
+  - nightfox Light  
+  - Noche Dark  
+  - Noche Light  
+  - nordfox Dark  
+  - nordfox Light  
+  - Ocote Dark  
+  - Ocote Light  
+  - OneDark Black Dark  
+  - OneDark Black Light  
+  - Oslo Dark  
+  - Oslo Light  
   - Oxocarbon Dark  
   - Oxocarbon Light  
+  - Papel  
+  - Paris Dark  
+  - Paris Light  
+  - Pastelón de Amarillos Dark  
+  - Pastelón de Amarillos Light  
+  - Penumbra Dark  
+  - Penumbra Dark Contrast Plus  
+  - Penumbra Dark Contrast Plus Light  
+  - Penumbra Dark Contrast Plus Plus  
+  - Penumbra Dark Contrast Plus Plus Light  
+  - Penumbra Light  
+  - Praha Dark  
+  - Praha Light  
+  - Precious Dark Eleven  
+  - Precious Dark Eleven Light  
+  - Precious Dark Fifteen  
+  - Precious Dark Fifteen Light  
+  - Precious Light Warm  
+  - Precious Light Warm Dark  
+  - Precious Light White  
+  - Precious Light White Dark  
+  - Rosé Pine  
+  - Rosé Pine Dawn  
+  - Rosé Pine Moon  
+  - SAGA Dark  
+  - SAGA Light  
   - selenized-black Dark  
   - selenized-black Light  
   - selenized-dark  
   - selenized-light  
   - selenized-white Dark  
   - selenized-white Light  
+  - Sequoia Monochrome Dark  
+  - Sequoia Monochrome Light  
+  - Sequoia Moonlight Dark  
+  - Sequoia Moonlight Light  
+  - Sequoia Retro Dark  
+  - Sequoia Retro Light  
+  - Serendipity Midnight  
+  - Serendipity Morning  
+  - Serendipity Sunset  
+  - Soft Server Dark  
+  - Soft Server Light  
+  - Sparky Dark  
+  - Sparky Light  
   - standardized-dark  
   - standardized-light  
+  - Still Alive Dark  
+  - Still Alive Light  
+  - Stranger Theme Dimension X Dark  
+  - Stranger Theme Dimension X Light  
+  - Stranger Theme Hawkins Dark  
+  - Stranger Theme Hawkins Light  
+  - Stranger Theme Starcourt Dark  
+  - Stranger Theme Starcourt Light  
+  - Stranger Theme The Lab Dark  
+  - Stranger Theme The Lab Light  
+  - Stranger Theme Tigers Dark  
+  - Stranger Theme Tigers Light  
+  - Stranger Theme Upside Down Dark  
+  - Stranger Theme Upside Down Light  
+  - Swamp Dark  
+  - Swamp Light  
   - tarot Dark  
   - tarot Light  
+  - terafox Dark  
+  - terafox Light  
+  - Terracotta Dark  
+  - Terracotta Light  
+  - Tinta Dark  
+  - Tinta Light  
+  - Tokio Dark  
+  - Tokio Light  
+  - Tokyo Night Moon Dark  
+  - Tokyo Night Moon Light  
+  - Tokyodark Dark  
+  - Tokyodark Light  
+  - Valua Dark  
+  - Valua Light  
+  - Vesper Dark  
+  - Vesper Light  
+  - X Dark  
+  - X Light  
+  - Yesterday Bright Dark  
+  - Yesterday Bright Light  
+  - Yesterday Dark  
+  - Yesterday Light  
+  - Yesterday Night Dark  
+  - Yesterday Night Light  
   - Zenbones Dark  
   - Zenbones Light  
 
@@ -46,10 +243,41 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Description text, CodeLens, and peek view file paths use a more readable gray
 - List hover background is more subtle so text on hovered rows is readable
 - Input validation messages use a neutral background with a colored border so the text is readable
+- Themes now come from [tinted-theming/schemes](https://github.com/tinted-theming/schemes) since the previous source was archived
 - Updated themes
-  - Apprentice Dark and Light replaced by Apprentice
-  - Catppuccin Dark and Light replaced by Catppuccin Frappe, Latte, Macchiato, and Mocha
-  - Rosé Pine, Rosé Pine Dawn, and Rosé Pine Moon no longer have separate Dark and Light versions
+  - Apprentice Dark  
+  - Apprentice Light  
+  - Atlas Dark  
+  - Atlas Light  
+  - Ayu Dark  
+  - Ayu Light  
+  - Ayu Mirage Dark  
+  - Ayu Mirage Light  
+  - Blueish Dark  
+  - Blueish Light  
+  - Dracula Dark  
+  - Dracula Light  
+  - Edge Dark  
+  - Edge Light  
+  - Everforest Dark  
+  - Everforest Light  
+  - Heetch Light  
+  - Material Lighter  
+  - Nord Light  
+  - PaperColor Dark  
+  - PaperColor Light  
+  - Tomorrow Dark  
+  - Tomorrow Light  
+
+### Removed
+- Removed themes. These need to be activated again under their new names
+  - Catppuccin Dark and Light, replaced by Catppuccin Frappe, Latte, Macchiato, and Mocha
+  - Github, replaced by Github Light and Github Dark
+  - Rosé Pine Dark and Light, replaced by Rosé Pine
+  - Rosé Pine Dawn Dark and Light, replaced by Rosé Pine Dawn
+  - Rosé Pine Moon Dark and Light, replaced by Rosé Pine Moon
+  - Still Alive, replaced by Still Alive Dark and Light
+  - Tokyodark, replaced by Tokyodark Dark and Light
 
 ### Fixed
 - Magenta symbol icons and text separators

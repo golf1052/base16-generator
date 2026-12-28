@@ -16,6 +16,7 @@ I am currently testing this extension with whatever the current node LTS version
 
 1. Get [base16-builder-typescript](https://github.com/golf1052/base16-builder-typescript) from NPM. `npm install -g base16-builder-typescript`. If you do not install the builder globally you'll need to run the generate steps manually.
 2. If you are planning on running the generate steps manually run `base16-builder update` in a directory where you want to setup the builder.
+3. The builder downloads schemes from a repository that was archived in 2023. To get the latest schemes run `node -e "require('/path/to/base16-generator/out/src/scripts/fetch-schemes.js').mainWithDir('.', 'sources/schemes')"` in the same directory. `build-themes.js` does this for you.
 
 ### Generate Themes
 

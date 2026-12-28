@@ -2,6 +2,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import * as child_process from 'child_process';
 import * as rimraf from 'rimraf';
+import * as fetch_schemes from './fetch-schemes';
 import * as generate_light_schemes from './generate-light-schemes';
 import * as finish_themes from './finish-themes';
 import * as list_themes from './list-themes';
@@ -16,25 +17,23 @@ function main(): void {
     }
     mkdirp.sync(dir);
 
-    // Make sure builder is updated.
     let options: child_process.ExecSyncOptionsWithStringEncoding = {
         cwd: dir,
         encoding: 'utf8'
     };
 
+    let updatedTemplatesDir = path.resolve(dir, '../../builder/templates/vscode/templates');
+    let schemesDir = path.join(dir, 'sources/schemes');
+    let themesDir = path.resolve(dir, '../../themes');
+
     try {
-        child_process.execSync('base16-builder update', options);
+        fetch_schemes.mainWithDir(dir, schemesDir);
     }
     catch (e) {
         printE(e);
     }
 
-    let updatedTemplatesDir = path.resolve(dir, '../../builder/templates/vscode/templates');
-    let schemesDir = path.join(dir, 'sources/schemes');
-    let themesDir = path.resolve(dir, '../../themes');
-
-    // Copy user updated template and its config to builder template directory. The config must be copied too
-    // because the upstream config uses a newer format that base16-builder doesn't support.
+    // Copy the template and its config to where the builder looks for them
     copy(updatedTemplatesDir, path.join(dir, 'sources/templates/vscode/templates'))
         .then(() => {
             // Generate light schemes
