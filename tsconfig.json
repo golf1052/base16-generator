@@ -1,6 +1,6 @@
 {
     "compilerOptions": {
-        "module": "commonjs",
+        "module": "node20",
         "target": "es2021",
         "outDir": "out",
         "lib": [
@@ -11,7 +11,7 @@
         "strict": true,
         "esModuleInterop": true,
         "forceConsistentCasingInFileNames": true,
-        "moduleResolution": "node"
+        "types": ["node", "mocha"]
     },
     "exclude": [
         "node_modules",
