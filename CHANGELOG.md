@@ -5,6 +5,56 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Added
+- Added theme colors introduced in VSCode since 1.19.1 (up to 1.152), including chat, Agents window, merge editor, multi diff editor, source control graph, sticky scroll, and top/bottom activity bar colors
+- Added themes
+  - caroline Dark  
+  - caroline Light  
+  - Catppuccin Frappe Dark  
+  - Catppuccin Frappe Light  
+  - Catppuccin Latte  
+  - Catppuccin Macchiato Dark  
+  - Catppuccin Macchiato Light  
+  - Catppuccin Mocha Dark  
+  - Catppuccin Mocha Light  
+  - eris Dark  
+  - eris Light  
+  - Evenok Dark  
+  - Evenok Light  
+  - Everforest Dark Hard  
+  - Everforest Dark Hard Light  
+  - Mountain Dark  
+  - Mountain Light  
+  - Oxocarbon Dark  
+  - Oxocarbon Light  
+  - selenized-black Dark  
+  - selenized-black Light  
+  - selenized-dark  
+  - selenized-light  
+  - selenized-white Dark  
+  - selenized-white Light  
+  - standardized-dark  
+  - standardized-light  
+  - tarot Dark  
+  - tarot Light  
+  - Zenbones Dark  
+  - Zenbones Light  
+
+### Changed
+- Focus borders, editor group borders, tab borders, diff line backgrounds, and debug/merge highlights now use theme colors instead of VSCode's default colors
+- Secondary buttons are now a neutral gray instead of purple so text and icons on them are readable
+- Description text, CodeLens, and peek view file paths use a more readable gray
+- List hover background is more subtle so text on hovered rows is readable
+- Input validation messages use a neutral background with a colored border so the text is readable
+- Updated themes
+  - Apprentice Dark and Light replaced by Apprentice
+  - Catppuccin Dark and Light replaced by Catppuccin Frappe, Latte, Macchiato, and Mocha
+  - Rosé Pine, Rosé Pine Dawn, and Rosé Pine Moon no longer have separate Dark and Light versions
+
+### Fixed
+- Magenta symbol icons and text separators
+- Red cursor and find match markers in the terminal overview ruler
+- Staged change gutter indicators being invisible in some light themes
 
 ## [1.19.1] - 2022-09-23
 ### Fixed
