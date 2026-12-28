@@ -4,8 +4,7 @@
 3024 Light  
 Apathy Dark  
 Apathy Light  
-Apprentice Dark  
-Apprentice Light  
+Apprentice  
 Ashes Dark  
 Ashes Light  
 Atelier Cave Dark  
@@ -69,8 +68,15 @@ Brogrammer Dark
 Brogrammer Light  
 Brush Trees Dark  
 Brush Trees Light  
-Catppuccin Dark  
-Catppuccin Light  
+caroline Dark  
+caroline Light  
+Catppuccin Frappe Dark  
+Catppuccin Frappe Light  
+Catppuccin Latte  
+Catppuccin Macchiato Dark  
+Catppuccin Macchiato Light  
+Catppuccin Mocha Dark  
+Catppuccin Mocha Light  
 Chalk Dark  
 Chalk Light  
 Circus Dark  
@@ -126,13 +132,19 @@ Equilibrium Dark
 Equilibrium Gray Dark  
 Equilibrium Gray Light  
 Equilibrium Light  
+eris Dark  
+eris Light  
 Espresso Dark  
 Espresso Light  
 Eva Dark  
 Eva Dim Dark  
 Eva Dim Light  
 Eva Light  
+Evenok Dark  
+Evenok Light  
+Everforest Dark Hard  
 Everforest Dark  
+Everforest Dark Hard Light  
 Everforest Light  
 Flat Dark  
 Flat Light  
@@ -219,6 +231,8 @@ Mocha Dark
 Mocha Light  
 Monokai Dark  
 Monokai Light  
+Mountain Dark  
+Mountain Light  
 Nebula Dark  
 Nebula Light  
 Nord Dark  
@@ -234,6 +248,8 @@ OneDark Dark
 OneDark Light  
 Outrun Dark  
 Outrun Light  
+Oxocarbon Dark  
+Oxocarbon Light  
 pandora  
 PaperColor Dark  
 PaperColor Light  
@@ -261,18 +277,21 @@ Qualia
 Railscasts Dark  
 Railscasts Light  
 Rebecca  
-Rosé Pine Dark  
-Rosé Pine Dawn Dark  
-Rosé Pine Dawn Light  
-Rosé Pine Light  
-Rosé Pine Moon Dark  
-Rosé Pine Moon Light  
+Rosé Pine Dawn  
+Rosé Pine Moon  
+Rosé Pine  
 Sagelight Dark  
 Sagelight Light  
 Sakura Dark  
 Sakura Light  
 Sandcastle Dark  
 Sandcastle Light  
+selenized-black Dark  
+selenized-black Light  
+selenized-dark  
+selenized-light  
+selenized-white Dark  
+selenized-white Light  
 Seti UI Dark  
 Seti UI Light  
 Shades of Purple Dark  
@@ -293,6 +312,8 @@ Spaceduck Dark
 Spaceduck Light  
 Spacemacs Dark  
 Spacemacs Light  
+standardized-dark  
+standardized-light  
 Stella Dark  
 Stella Light  
 Still Alive  
@@ -304,6 +325,8 @@ Synth Midnight Terminal Dark
 Synth Midnight Terminal Light  
 Tango Dark  
 Tango Light  
+tarot Dark  
+tarot Light  
 tender Dark  
 tender Light  
 Tokyo City Dark  
@@ -352,5 +375,7 @@ Woodland Dark
 Woodland Light  
 XCode Dusk Dark  
 XCode Dusk Light  
+Zenbones Dark  
+Zenbones Light  
 Zenburn Dark  
 Zenburn Light  
