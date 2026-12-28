@@ -52,6 +52,8 @@ If you want or need to run the steps manually
 4. Modify `builder/templates/vscode/templates/default.mustache` to reflect the changes made in `reference-theme/base16-ocean-dark.json`. Follow the template hex variables found [here](https://github.com/chriskempson/base16/blob/main/builder.md#template-tags).
 5. Follow the steps in Generate Themes
 
+The [theme audit](tools/theme-audit/README.md) lists colors that VSCode has added since the last update and makes a report of what each color looks like in VSCode.
+
 If you want to inspect the colors used by syntax run the command `Developer: Inspect Editor Tokens and Scopes`.
 
 ## Pushing Changes

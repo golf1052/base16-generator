@@ -87,7 +87,8 @@
   "scripts": {
     "vscode:prepublish": "tsc -p ./",
     "compile": "tsc -watch -p ./",
-    "test": "node ./out/test/runTest.js"
+    "test": "node ./out/test/runTest.js",
+    "theme-audit": "node ./tools/theme-audit"
   },
   "dependencies": {
     "jsonc-parser": "^3.3.1"
