@@ -29,12 +29,13 @@ function main(): void {
         printE(e);
     }
 
-    let updatedTemplateFile = path.resolve(dir, '../../builder/templates/vscode/templates/default.mustache');
+    let updatedTemplatesDir = path.resolve(dir, '../../builder/templates/vscode/templates');
     let schemesDir = path.join(dir, 'sources/schemes');
     let themesDir = path.resolve(dir, '../../themes');
 
-    // Copy user updated template to builder template directory
-    copy(updatedTemplateFile, path.join(dir, 'sources/templates/vscode/templates/default.mustache'))
+    // Copy user updated template and its config to builder template directory. The config must be copied too
+    // because the upstream config uses a newer format that base16-builder doesn't support.
+    copy(updatedTemplatesDir, path.join(dir, 'sources/templates/vscode/templates'))
         .then(() => {
             // Generate light schemes
             generate_light_schemes.mainWithDir(schemesDir);

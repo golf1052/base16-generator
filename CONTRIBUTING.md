@@ -28,6 +28,7 @@ If you want or need to run the steps manually
 > Tip: Create a backup of the `schemes` directory created by the builder before running the next step. This makes it easy to revert changes. 
 
 1. Run `node /path/to/base16-generator/out/src/scripts/generate-light-schemes.js` inside the `schemes` directory. The `schemes` directory should be under `sources` in the directory you setup the builder. This script will generate light versions of schemes from dark version of schemes as well as making sure the scheme title contains Light or Dark as needed.
+2. Copy `config.yaml` and `default.mustache` from `/path/to/base16-generator/builder/templates/vscode/templates` to `sources/templates/vscode/templates` in the directory you setup the builder, overwriting the existing files.
 3. Now in the root of the directory you set up the builder run `base16-builder build --template vscode`. This will create the themes from the generated schemes and put them in `themes`.
 4. Remove all files in `/path/to/base16-generator/themes` and then copy the generated themes there.
 5. Now run `node /path/to/base16-generator/out/src/scripts/finish-theme.js` inside the `themes` directory.
