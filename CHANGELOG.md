@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [1.20.0] - 2026-12-28
 ### Added
 - Added theme colors introduced in VSCode since 1.19.1 (up to 1.152), including chat, Agents window, merge editor, multi diff editor, source control graph, sticky scroll, and top/bottom activity bar colors
 - Added themes
