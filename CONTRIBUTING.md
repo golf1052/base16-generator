@@ -67,3 +67,4 @@ When pushing changes make sure that code changes and theme updates are in separa
 2. `vsce package`
 3. Ensure `OVSX_TOKEN` environment variable is set
 4. `node out/src/scripts/publish.js`
+    - To publish to only one registry add `--only vsce` or `--only ovsx`. `--only vsce` doesn't need `OVSX_TOKEN`.
